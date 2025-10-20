@@ -1,0 +1,184 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body {
+    margin: 0;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    
+    color: #FFFF00; 
+    /* background-image: url(assets/fundo.jpg); */
+    background-color: #666666;
+    height: 400px;
+    background-size: cover;
+     /* background-color: grey; */
+    display: block;
+     justify-content: center;
+     align-items: center; 
+    color: white; 
+    font-size: 36px;
+    text-align: center;     
+    background-repeat: no-repeat;
+    opacity: 0.9;
+    z-index: -1;
+}
+
+header {
+    background-color: black; 
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: "Papyrus", cursive;
+    font-size: 48px;
+    color: white; 
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: white; 
+    font-size: 18px;
+    transition: background-color 1.0s ease;
+}
+a:hover{
+   color: #38F400;
+    background: none;
+}
+nav button{
+    background-color: #38F400;
+    border: none;
+    border-radius: 15px;
+    gap: 15px;
+    transition: background-color 0.5s ease;
+    width: 95px;
+}
+button:hover{
+    background: grey;
+    color: white;
+}
+
+
+.banner {
+    background-image: url('assets/fundo.jpg'); 
+    height: 400px;
+    background-size: cover;
+     /* background-color: grey; */
+    display: block;
+     justify-content: center;
+     align-items: center; 
+    color: white; 
+    font-size: 36px;
+    text-align: center;
+}
+.banner a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.services {
+    /* background-color: #D3D3D3;  */
+    padding: 40px;
+    text-align: center;
+    padding: 15px;
+    line-height: 1.1;
+    gap: 15px;
+    z-index: -1;
+}   
+.services h2{
+    color: white;
+    padding: 15px;
+    z-index: -1;
+}
+
+.services p {
+    /* background-color: WHITE; */
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+    z-index: -1;
+}
+
+.team {
+    /* background-color: #D3D3D3;   */
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.team div {
+    text-align: center;
+    background-color: black;
+}
+
+.team img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px;
+}
+
+.team p {
+    font-family: "Brush Script MT", cursive;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+.contact {
+    /* background-color: #D3D3D3;   */
+    padding: 40px;
+    color: white;
+    padding: 15px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact input, .contact textarea {
+    display:block;
+    text-align: start;
+    width: 40%;
+    margin-bottom: 10px;
+    padding: 5px;
+    /* border: 1px solid #FF0000;  */
+}
+
+.contact button {
+    background-color: #38F400; 
+    color: black;
+    border-radius: 15px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+.contact button:hover{
+    background: blue;
+    color: white;
+}
+
+footer {
+    background-color: black;    
+    text-align: center;
+    padding: 20px;
+    font-family: "Comic Sans MS", cursive;
+}
+.team img{
+    background-color: black;
+}
+footer a {
+    color: white;
+    display: block;
+    font-size: 15px;
+    padding: 15px;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
